@@ -23,7 +23,7 @@ export const Home = () => {
       {/* SpaceButton */}
 
       <section className="button-section">
-        <a href='https://docs.google.com/forms/d/e/1FAIpQLSdi0pQU4D_4i2UBk1brPG9NL-K5TmA3I276aq8Q5NQUlnm9fw/viewform?usp=sf_link' target="_blank" without rel="noreferrer">
+        <a href='https://forms.gle/4dSKBjGFC7zY41m56' target="_blank" without rel="noreferrer">
         <SpaceButton />
         </a>
       </section>
