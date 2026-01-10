@@ -32,8 +32,7 @@ const About = () => {
                 <div className="day">
                     <div className="about-circle">Day 2</div>
                     <p className="day-description">
-                   Participants will be introduced to the fundamentals of Deep Learning, including key concepts such as neural networks and their applications in modern AI systems. The session will then move into a hands-on Deep Learning project, where participants will implement these concepts in practice under the guidance of SAE Club members. This interactive and project-driven approach ensures a deeper understanding of Deep Learning while providing real-world exposure.
-E-certificates will be awarded to all participants in recognition of their participation and learning. </p>
+                   The workshop continues with an introduction to Deep Learning, covering key concepts such as neural networks and their applications in AI. Participants will work on a hands-on Deep Learning project, applying what they’ve learned under the guidance of SAE Club members. This interactive session ensures attendees gain both practical skills and theoretical understanding. E-certificates will be awarded to all participants in recognition of their learning and participation. </p>
                 </div>
             </div>
         </div>
