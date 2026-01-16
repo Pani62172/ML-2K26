@@ -142,6 +142,26 @@
   .flip-card {
     font-size: 2.7rem; /* Font size for the flip card */
   }
+  
+  /* Make the clock pieces wrap and show two per row on small screens */
+  .flip-clock {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .flip-clock__piece {
+    width: calc(50% - 12px);
+    margin-right: 0;
+    box-sizing: border-box;
+    /* Center contents vertically and horizontally */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
 }
 @media (max-width: 480px){
   .flip-clock__slot {
@@ -150,5 +170,37 @@
   
   .flip-card {
     font-size: 2.3rem; /* Font size for the flip card */
+  }
+  
+  /* Slightly smaller gaps for very small screens */
+  .flip-clock {
+    gap: 8px;
+  }
+
+  .flip-clock__piece {
+    width: calc(50% - 8px);
+  }
+}
+
+/* Additional centering adjustments for mobile: keep the flip card block centered */
+@media (max-width: 600px) {
+  .flip-card {
+    margin: 0 auto;
+  }
+
+  .flip-clock__slot {
+    text-align: center;
+    width: 100%;
+  }
+
+  /* Make sure the visual pieces inside the flip card don't overflow when centered */
+  .flip-card__top,
+  .flip-card__bottom,
+  .flip-card__back-bottom,
+  .flip-card__back::before,
+  .flip-card__back::after {
+    width: auto;
+    min-width: 1.6em;
+    margin: 0 auto;
   }
 }
