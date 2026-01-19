@@ -49,7 +49,7 @@ export const Navbar = () => {
             onClick={(e) => {
               e.preventDefault(); // Prevents the default behavior of NavLink
               window.open(
-                "https://docs.google.com/forms/d/e/1FAIpQLSdi0pQU4D_4i2UBk1brPG9NL-K5TmA3I276aq8Q5NQUlnm9fw/viewform?usp=sf_link",
+                "https://docs.google.com/forms/d/e/1FAIpQLSe9vYAwFeds19fkRzGZAFSM8Liukl06MPj0_l3CrgJaMd2Rkg/viewform",
                 "_blank",
                 "noopener,noreferrer"
               );

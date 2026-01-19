@@ -4,7 +4,8 @@ import Timer from './Timer';
 import SpaceButton from './SpaceButton';
 
 export const Home = () => {
-  const targetDate = '2024-11-09T10:00:00';
+  // Updated target date to 17th January. Assumed year 2026 based on current date.
+  const targetDate = '2026-01-17T10:00:00';
 
   return (
     <div className="home-container">
@@ -23,7 +24,7 @@ export const Home = () => {
       {/* SpaceButton */}
 
       <section className="button-section">
-        <a href='https://forms.gle/4dSKBjGFC7zY41m56' target="_blank" without rel="noreferrer">
+        <a href='https://docs.google.com/forms/d/e/1FAIpQLSe9vYAwFeds19fkRzGZAFSM8Liukl06MPj0_l3CrgJaMd2Rkg/viewform' target="_blank" without rel="noreferrer">
         <SpaceButton />
         </a>
       </section>
